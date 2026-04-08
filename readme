@@ -1,0 +1,23 @@
+# 🎵 Music Player
+
+A simple music player built using HTML, CSS, and JavaScript.
+
+## 🚀 Features
+
+* Play / Pause songs
+* Next / Previous controls
+* Song progress bar
+* Display song duration
+* Responsive design
+
+## 🛠️ Tech
+
+HTML, CSS, JavaScript
+
+## ▶️ Run
+
+Open `index.html` in browser
+
+## 👨‍💻 Author
+
+Rayyan
